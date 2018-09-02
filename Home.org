@@ -1,0 +1,2 @@
+Welcome to the coke wiki!
+https://github.com/nattapong4570/coke/compare/master@%7B1day%7D...master
